@@ -1,0 +1,10 @@
+services:
+  autosaving-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: blk-hacking-ind-charant-k
+    ports:
+      - "5477:6477"
+    restart: unless-stopped
+
